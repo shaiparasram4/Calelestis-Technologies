@@ -1,0 +1,62 @@
+PASS: four enterprises
+PASS: eight organizations
+PASS: ten operational roles
+PASS: 27 seeded requests
+PASS: 15 seeded incidents
+PASS: cross-enterprise requests
+PASS: cross-organization requests
+PASS: wrong password rejected
+PASS: password not stored in plaintext
+PASS: enterprise admin restricted to own enterprise
+PASS: specialist denied admin operations
+PASS: invalid email rejected
+PASS: weak password rejected
+PASS: account update
+PASS: admin CRUD
+PASS: risk scoring
+PASS: incident not visible before routing
+PASS: incident update recalculates risk
+PASS: recipient gains case access
+PASS: sender cannot complete request
+PASS: invalid transition rejected
+PASS: valid lifecycle
+PASS: linked incident protected from deletion
+PASS: incident delete
+PASS: report totals match model
+PASS: snapshot round trip
+PASS: restored authentication
+PASS: 27 checks completed
+
+Prior UI smoke check (before seed risk-score adjustment): PASS: Swing administrator and SOC workspaces, all admin tabs and refresh.
+Faker integration not executed: Maven Central DNS unavailable.
+
+Commented edition verification (JDK 17 target, offline fixture):
+PASS: four enterprises
+PASS: eight organizations
+PASS: ten operational roles
+PASS: 27 seeded requests
+PASS: 15 seeded incidents
+PASS: cross-enterprise requests
+PASS: cross-organization requests
+PASS: wrong password rejected
+PASS: password not stored in plaintext
+PASS: enterprise admin restricted to own enterprise
+PASS: specialist denied admin operations
+PASS: invalid email rejected
+PASS: weak password rejected
+PASS: account update
+PASS: admin CRUD
+PASS: risk scoring
+PASS: incident not visible before routing
+PASS: incident update recalculates risk
+PASS: recipient gains case access
+PASS: sender cannot complete request
+PASS: invalid transition rejected
+PASS: valid lifecycle
+PASS: linked incident protected from deletion
+PASS: incident delete
+PASS: report totals match model
+PASS: snapshot round trip
+PASS: restored authentication
+PASS: 27 checks completed
+PASS: Swing administrator and SOC workspaces, all admin tabs and refresh

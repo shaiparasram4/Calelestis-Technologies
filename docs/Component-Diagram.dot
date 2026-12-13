@@ -1,0 +1,8 @@
+digraph G { graph [rankdir=TB,bgcolor="white",pad="0.35",nodesep="0.45",ranksep="0.55",fontname="Helvetica",labelloc=t,label="CALELESTIS TECHNOLOGIES | High-level component architecture",fontsize=22]; node [shape=box,style="rounded,filled",fillcolor="#EDF3F8",color="#185B99",fontname="Helvetica",fontsize=13,margin="0.2,0.12"]; edge [color="#435466",fontname="Helvetica",fontsize=10]; Users [label="International specialists + administrators"]; UI [label="Swing UI | App
+Login • role workspace • CRUD • reporting"]; Svc [label="Business rules | Service
+Authorization • validation • routing • reporting"]; Model [label="Domain model | Model
+Network • enterprise • organization • account
+Incident • work request • audit"]; Sec [label="Security
+PBKDF2 password hashing"]; Seed [label="Configuration | Seed
+Java Faker + controlled fixtures"]; Store [label="Local persistence | Store
+Filtered object snapshot"]; Csv [label="CSV summary export"]; Users -> UI; UI -> Svc [label=" actions / results"]; Svc -> Model [label=" reads / updates"]; Svc -> Sec [label=" verify / hash"]; Seed -> Svc [label=" populate"]; UI -> Store [label=" save / load"]; Store -> Model [label=" snapshot",dir=both]; UI -> Csv [label=" export"]; {rank=same; Sec; Model; Store; Csv} }
