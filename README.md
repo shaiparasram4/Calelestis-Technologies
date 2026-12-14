@@ -2,7 +2,6 @@
 ## Global Security Operations | INFO 5100 Final Project
 **Student / project owner:** Shai Rashada-Parasram  
 **Course:** Northeastern University INFO 5100  
-**Edition:** Commented study version (AI-assisted).
 
 Every Java source file contains explanatory comments above meaningful declarations, statements and control-flow blocks. Whitespace and comments were updated without changing executable code. Start with `Model.java`, `Service.java` (particularly `report`), and `App.java` to prepare for the Q&A.
 
